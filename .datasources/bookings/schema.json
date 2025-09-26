@@ -1,0 +1,49 @@
+
+{
+  "name": "bookings",
+  "title": "包厢预订",
+  "schemas": [
+    {
+      "name": "room_id",
+      "title": "包厢ID",
+      "type": "String"
+    },
+    {
+      "name": "date",
+      "title": "预订日期",
+      "type": "Date",
+      "format": "date"
+    },
+    {
+      "name": "time_slot",
+      "title": "时间段",
+      "type": "String"
+    },
+    {
+      "name": "customer_name",
+      "title": "客户姓名",
+      "type": "String"
+    },
+    {
+      "name": "phone",
+      "title": "联系电话",
+      "type": "String"
+    },
+    {
+      "name": "status",
+      "title": "预订状态",
+      "type": "String"
+    },
+    {
+      "name": "created_by",
+      "title": "创建人",
+      "type": "String"
+    },
+    {
+      "name": "notes",
+      "title": "备注",
+      "type": "String"
+    }
+  ]
+}
+  

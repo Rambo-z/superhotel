@@ -1,0 +1,18 @@
+
+{
+  "name": "rooms",
+  "title": "包厢信息",
+  "schemas": [
+    {
+      "name": "name",
+      "title": "包厢名称",
+      "type": "String"
+    },
+    {
+      "name": "capacity",
+      "title": "容纳人数",
+      "type": "Number"
+    }
+  ]
+}
+  

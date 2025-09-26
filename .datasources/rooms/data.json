@@ -1,0 +1,39 @@
+
+[
+  {
+    "_id": "1",
+    "name": "VIP包厢A",
+    "capacity": 12,
+    "createdAt": 1704067200000,
+    "updatedAt": 1704067200000
+  },
+  {
+    "_id": "2",
+    "name": "VIP包厢B",
+    "capacity": 10,
+    "createdAt": 1704067200000,
+    "updatedAt": 1704067200000
+  },
+  {
+    "_id": "3",
+    "name": "大包厢C",
+    "capacity": 8,
+    "createdAt": 1704067200000,
+    "updatedAt": 1704067200000
+  },
+  {
+    "_id": "4",
+    "name": "中包厢D",
+    "capacity": 6,
+    "createdAt": 1704067200000,
+    "updatedAt": 1704067200000
+  },
+  {
+    "_id": "5",
+    "name": "小包厢E",
+    "capacity": 4,
+    "createdAt": 1704067200000,
+    "updatedAt": 1704067200000
+  }
+]
+  
